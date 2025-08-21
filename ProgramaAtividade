@@ -1,0 +1,23 @@
+void main() {
+  // 1. Declaração e atribuição de valores às variáveis
+
+  // Variável para armazenar o nome do produto (String)
+  String nomeProduto = "Smartphone Modelo X";
+
+  // Variável para armazenar a quantidade em estoque (int)
+  int quantidadeEstoque = 50;
+
+  // Variável para armazenar o preço unitário (double)
+  double precoUnitario = 1999.90;
+
+  // Variável para indicar se o produto está disponível (bool)
+  bool disponivelParaVenda = true;
+
+  // 2. Exibição dos valores no console
+  print("--- Detalhes do Produto ---");
+  print("Nome do Produto: $nomeProduto");
+  print("Quantidade em Estoque: $quantidadeEstoque unidades");
+  print("Preço Unitário: R\$ $precoUnitario");
+  print("Disponível para Venda: $disponivelParaVenda");
+  print("---------------------------");
+}
